@@ -1,4 +1,5 @@
 Welcome to the pokemon game wiki page!
+Authored By Ofri Tavor and Nir Sasson.
 
 # Agent
 
