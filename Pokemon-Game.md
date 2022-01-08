@@ -44,11 +44,11 @@ We created Pokemon comparator and Edge comparator which compare by the value of 
 7.	if there are agents we didn’t assign yet, we will assign them to the center node.
 
 
-# Allocation Algorithm:
+# Allocation Algorithm
 
 In this wiki page we will introduce you to the allocation algorithm we used in this assignment.
 
-## Decision Making:
+## Decision Making
 
 Each time before running the algorithm, we update the current Hash Maps so they will match the current scenario and the algorithm will be relevant.
 This algorithm is based on greedy algorithm, always go to the closest pokemon, which allow the agent to get points faster and get faster, This algorithm is also make the agent smarter:
@@ -70,7 +70,7 @@ If agent a is trying to catch a pokemon which agent b can catch faster, they wil
 The algorithm does not take into account the distance between an agent and a pokemon in the calculations, it will only take into account the time that the agent need in order to catch the pokemon.
 
 
-## Algorithm:
+## Algorithm
 
 1. create a HashMap for the allocated pokemons
 
