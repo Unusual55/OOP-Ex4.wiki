@@ -1,4 +1,5 @@
 Welcome to our GUI wiki page!
+Authored By Ofri Tavor and Nir Sasson.
 
 # Main Panel
 
