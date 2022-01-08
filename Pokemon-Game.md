@@ -47,26 +47,31 @@ We created Pokemon comparator and Edge comparator which compare by the value of 
 # Allocation Algorithm:
 
 In this wiki page we will introduce you to the allocation algorithm we used in this assignment.
+
+## Decision Making:
+
 Each time before running the algorithm, we update the current Hash Maps so they will match the current scenario and the algorithm will be relevant.
 This algorithm is based on greedy algorithm, always go to the closest pokemon, which allow the agent to get points faster and get faster, This algorithm is also make the agent smarter:
-## Environment understanding:
+
+**Environment understanding:**
 
 If the agent is trying to catch a pokemon for a long time and fails, it means something happened, he is maybe stuck in a loop between two edges and it takes a lot of time to catch the pokemon. This algorithm will notice that the agent is stuck, and reallocate the agent target to avoid time wasting.
 
-## Adaptive and flexibility:
+**Adaptive and flexibility:**
 
 The agent will notice if there is a pokemon which he can catch faster than its current target and will try to catch it first, that way the agent will get more points.
 
-## Cooperation between the agents:
+**Cooperation between the agents:**
 
 If agent a is trying to catch a pokemon which agent b can catch faster, they will switch they’re targets, and they are allowed to do it once per pokemon per agent, which means if they switched targets, they can’t switch it again, that way they will avoid a race for the same pokemons.
 
-## Time dependant decision making:
+**Time dependant decision making:**
 
 The algorithm does not take into account the distance between an agent and a pokemon in the calculations, it will only take into account the time that the agent need in order to catch the pokemon.
 
 
-Allocation algorithm:
+## Algorithm:
+
 1. create a HashMap for the allocated pokemons
 
 2. Loop through the agents
