@@ -1,4 +1,5 @@
 Welcome to the graph wiki page
+Authored By Ofri Tavor and Nir Sasson.
 
 # Node
 
